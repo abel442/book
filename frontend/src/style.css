@@ -1,0 +1,84 @@
+.App {
+  height: 100vh;
+  padding: 0 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.books {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.book {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.book img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  background-color: #c1e1c1;
+}
+
+.book p {
+  font-size: 14px;
+}
+
+.book span {
+  font-weight: bold;
+}
+
+.delete {
+  border: 1px solid #ff9191;
+  padding: 3px 6px;
+  background-color: white;
+  cursor: pointer;
+  color: #ff9191;
+}
+
+.update {
+  border: 1px solid #91baff;
+  padding: 3px 6px;
+  background-color: white;
+  cursor: pointer;
+  color: #91baff;
+}
+
+.update a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.form input {
+  width: 250px;
+  padding: 10px;
+  border: 1px solid gray;
+}
+
+.formButton, .form button {
+  border: none;
+  padding: 10px;
+  background-color: #ff9191;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
